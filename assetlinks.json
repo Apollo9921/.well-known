@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.apollo9921.quizrise",
+      "sha256_cert_fingerprints": [
+        "2B:04:5F:59:B5:4B:AB:1C:8F:8E:70:D4:F8:CC:4A:C7:4D:7B:61:6D:FB:CF:BF:1E:B8:B2:6A:93:2A:EA:AB:17" 
+      ]
+    }
+  }
+]
